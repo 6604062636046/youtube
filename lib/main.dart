@@ -11,7 +11,7 @@ class YouTubeClone extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      theme: ThemeData.dark(), // ใช้ Dark Mode ให้เหมือน YouTube
+      theme: ThemeData.dark(),
       home: const HomeScreen(),
     );
   }
@@ -112,8 +112,8 @@ class VideoCard extends StatelessWidget {
     return Column(
       children: [
         // รูป Thumbnail
-        Image.network(
-          'https://kpop-center.com/wp-content/uploads/2024/09/aespa_main-2.png',
+        Image.asset(
+          'assets/images/aespa_1.png',
           width: double.infinity,
           height: 200,
           fit: BoxFit.cover,
